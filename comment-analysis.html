@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Social Media Comment Analysis Bot | Polina Pashintseva</title>
+  <meta name="description" content="Portfolio case study: Python Telegram bot for YouTube and VK comment analysis." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Project Portfolio</a>
+    <nav aria-label="Site navigation">
+      <a href="emg.html">EMG Study</a>
+      <a href="comment-analysis.html">Comment Analysis Bot</a>
+      <a href="gait-analysis.html">Gait Analysis</a>
+      <a href="#overview">Overview</a>
+      <a href="#features">Features</a>
+      <a href="#evidence">Evidence</a>
+      <a href="#code">Code</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">User Behavior Analytics · Automation · API Integration</p>
+        <h1>Social Media Comment Analysis Bot</h1>
+        <p class="lead">A Python-based Telegram bot built to collect and summarize large volumes of YouTube and VK comments, helping the team quickly identify discussion patterns, engagement signals, spam/bot-like activity, and brand mentions.</p>
+        <div class="quick-actions" aria-label="Project links">
+          <a class="button primary" href="#evidence">View demo</a>
+          <a class="button" href="assets/comment-analysis-bot.py" target="_blank">Open code file</a>
+          <a class="button" href="emg.html">Back to EMG project</a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <video controls preload="metadata" src="assets/comment-bot-demo.mp4"></video>
+        <figcaption>Remaining evidence: screen recording of the bot workflow.</figcaption>
+      </figure>
+    </section>
+
+    <section id="overview" class="section two-column">
+      <div>
+        <p class="section-label">01 · Overview</p>
+        <h2>Project summary</h2>
+      </div>
+      <div class="content-card">
+        <p>This project emerged from a recurring social media analytics problem: manually reviewing large comment sections was slow, inconsistent, and difficult to share across colleagues.</p>
+        <p>I built a Telegram bot that accepted a YouTube video or VK post link, collected comments through platform APIs, and returned a compact analytical report directly inside Telegram.</p>
+        <dl class="facts">
+          <div><dt>Role</dt><dd>Concept, Python development, API integration, analysis logic, bot workflow, testing</dd></div>
+          <div><dt>Question</dt><dd>Can routine comment monitoring be automated enough to turn large discussion threads into quick user-behavior insights?</dd></div>
+          <div><dt>Output</dt><dd>Working Telegram bot, comment collection pipeline, engagement summaries, spam/bot-like filters, sentiment overview</dd></div>
+          <div><dt>Status</dt><dd>The original bot was later deleted; preserved evidence includes source code and a screen recording.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <p class="section-label">02 · Features</p>
+      <h2>What the bot did</h2>
+      <div class="grid cards">
+        <article class="content-card">
+          <h3>Comment collection</h3>
+          <p>The bot extracted video/post IDs from links and fetched comments from YouTube or VK through their APIs.</p>
+        </article>
+        <article class="content-card">
+          <h3>Engagement signals</h3>
+          <p>It surfaced the most liked comments, most replied-to comments, repeated phrases, and a simple engagement-rate proxy.</p>
+        </article>
+        <article class="content-card">
+          <h3>Noise filtering</h3>
+          <p>The script separated likely human comments from spam and bot-like comments using simple rule-based detectors.</p>
+        </article>
+        <article class="content-card">
+          <h3>Sentiment overview</h3>
+          <p>For comments classified as human-like, the bot used VADER sentiment analysis to summarize positive, neutral, and negative tone.</p>
+        </article>
+        <article class="content-card">
+          <h3>Brand mentions</h3>
+          <p>The bot specifically searched for Hochland mentions and labeled their tone as positive, neutral, or negative.</p>
+        </article>
+        <article class="content-card">
+          <h3>Telegram interface</h3>
+          <p>The output was designed for quick internal use: send a link, wait for analysis, receive a compact report in chat.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="architecture" class="section two-column">
+      <div>
+        <p class="section-label">03 · Workflow</p>
+        <h2>From link to report</h2>
+      </div>
+      <div class="content-card">
+        <ol class="steps">
+          <li><strong>User sends a link:</strong> YouTube video or VK post.</li>
+          <li><strong>Bot detects platform:</strong> parses video ID or VK wall post information.</li>
+          <li><strong>API request:</strong> collects up to 200 comments with likes and reply counts.</li>
+          <li><strong>Analysis:</strong> classifies spam/bot-like comments, counts sentiment, finds repeated texts and engagement leaders.</li>
+          <li><strong>Report:</strong> sends a concise Telegram summary with the most important discussion signals.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="evidence" class="section">
+      <p class="section-label">04 · Evidence</p>
+      <h2>Demo and source code</h2>
+      <div class="evidence-layout">
+        <div class="content-card">
+          <h3>Screen recording</h3>
+          <video controls preload="metadata" src="assets/comment-bot-demo.mp4"></video>
+        </div>
+        <div class="content-card links-card">
+          <h3>Artifacts</h3>
+          <a href="assets/comment-analysis-bot.py" target="_blank">Python source code</a>
+          <a href="#code">Read code excerpt on this page</a>
+          <a href="emg.html">EMG project page</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="reflection" class="section two-column">
+      <div>
+        <p class="section-label">05 · Reflection</p>
+        <h2>Why this project matters</h2>
+      </div>
+      <div class="content-card">
+        <p>The project was not intended as a polished production system. Its value was in creating a practical analytical tool quickly, connecting real platform data to a usable interface, and reducing the amount of manual work required to understand audience reactions.</p>
+        <p>For my HCI portfolio, this project shows a different side of my work: using automation and data analysis to study user behavior at scale, rather than measuring a single embodied interaction as in the EMG project.</p>
+      </div>
+    </section>
+
+    <section id="code" class="section">
+      <p class="section-label">06 · Code</p>
+      <h2>Source code</h2>
+      <p class="note">API keys and tokens are redacted in this public portfolio version.</p>
+      <details class="code-block">
+        <summary>Show Python bot code</summary>
+<pre><code># -*- coding: utf-8 -*-
+
+import re
+import asyncio
+from aiogram import Bot, Dispatcher, types
+from aiogram.filters import CommandStart
+from googleapiclient.discovery import build
+from collections import Counter
+from nltk.sentiment.vader import SentimentIntensityAnalyzer
+import nltk
+import requests
+
+nltk.download(&#x27;vader_lexicon&#x27;)
+
+# API keys and tokens were removed from this public portfolio version.
+BOT_TOKEN = &#x27;REDACTED_TELEGRAM_BOT_TOKEN&#x27;
+YOUTUBE_API_KEY = &#x27;REDACTED_YOUTUBE_API_KEY&#x27;
+VK_ACCESS_TOKEN = &#x27;REDACTED_VK_ACCESS_TOKEN&#x27;
+VK_API_VERSION = &#x27;5.131&#x27;
+
+bot = Bot(token=BOT_TOKEN)
+dp = Dispatcher()
+sentiment = SentimentIntensityAnalyzer()
+
+
+def extract_youtube_video_id(url):
+    match = re.search(r&#x27;(?:v=|youtu\.be/|shorts/)([\w-]+)&#x27;, url)
+    return match.group(1) if match else None
+
+
+def fetch_youtube_comments(video_id, max_results=200):
+    youtube = build(&#x27;youtube&#x27;, &#x27;v3&#x27;, developerKey=YOUTUBE_API_KEY)
+    comments = []
+    request = youtube.commentThreads().list(
+        part=&#x27;snippet&#x27;,
+        videoId=video_id,
+        maxResults=min(max_results, 100),
+        textFormat=&#x27;plainText&#x27;
+    )
+    while request:
+        response = request.execute()
+        for item in response[&#x27;items&#x27;]:
+            snippet = item[&#x27;snippet&#x27;][&#x27;topLevelComment&#x27;][&#x27;snippet&#x27;]
+            comments.append({
+                &#x27;text&#x27;: snippet.get(&#x27;textDisplay&#x27;, &#x27;&#x27;),
+                &#x27;likeCount&#x27;: snippet.get(&#x27;likeCount&#x27;, 0),
+                &#x27;replies&#x27;: item[&#x27;snippet&#x27;].get(&#x27;totalReplyCount&#x27;, 0)
+            })
+        request = youtube.commentThreads().list_next(request, response)
+        if len(comments) &gt;= max_results:
+            break
+    return comments
+
+
+def extract_vk_post_info(url):
+    m = re.search(r&#x27;wall(-?\d+)_(\d+)&#x27;, url)
+    if m:
+        return int(m.group(1)), int(m.group(2))
+    return None, None
+
+
+def fetch_vk_comments(url, max_results=200):
+    owner_id, post_id = extract_vk_post_info(url)
+    if owner_id is None or post_id is None:
+        return []
+
+    comments = []
+    count = 100
+    offset = 0
+    while len(comments) &lt; max_results:
+        params = {
+            &#x27;owner_id&#x27;: owner_id,
+            &#x27;post_id&#x27;: post_id,
+            &#x27;need_likes&#x27;: 1,
+            &#x27;count&#x27;: min(count, max_results - len(comments)),
+            &#x27;offset&#x27;: offset,
+            &#x27;access_token&#x27;: VK_ACCESS_TOKEN,
+            &#x27;v&#x27;: VK_API_VERSION
+        }
+        resp = requests.get(&#x27;https://api.vk.com/method/wall.getComments&#x27;, params=params).json()
+        if &#x27;error&#x27; in resp:
+            break
+        items = resp.get(&#x27;response&#x27;, {}).get(&#x27;items&#x27;, [])
+        if not items:
+            break
+        for c in items:
+            comments.append({
+                &#x27;text&#x27;: c.get(&#x27;text&#x27;, &#x27;&#x27;),
+                &#x27;likeCount&#x27;: c.get(&#x27;likes&#x27;, {}).get(&#x27;count&#x27;, 0),
+                &#x27;replies&#x27;: c.get(&#x27;thread&#x27;, {}).get(&#x27;count&#x27;, 0)
+            })
+        if len(items) &lt; count:
+            break
+        offset += count
+    return comments
+
+
+def is_spam(text):
+    text = text.lower()
+    return bool(re.search(r&#x27;подпишись|бесплатно|http|t\.me/&#x27;, text))
+
+
+def is_bot_like(text):
+    text = text.lower()
+    return len(text) &lt; 6 or text.count(&#x27;🔥&#x27;) &gt; 2 or len(set(text.split())) &lt;= 2 or bool(re.match(r&#x27;https?://&#x27;, text))
+
+
+def analyze_comments(comments):
+    sentiment_sum = {&#x27;positive&#x27;: 0, &#x27;neutral&#x27;: 0, &#x27;negative&#x27;: 0}
+    bot_count = spam_count = human_count = total_likes = 0
+    most_liked = sorted(comments, key=lambda x: x[&#x27;likeCount&#x27;], reverse=True)[:5]
+    most_replied = sorted(comments, key=lambda x: x[&#x27;replies&#x27;], reverse=True)[:5]
+    texts = [re.sub(r&#x27;\W+&#x27;, &#x27; &#x27;, c[&#x27;text&#x27;]).strip().lower() for c in comments]
+    repeated = Counter(texts).most_common(5)
+    brand_mentions = []
+
+    for c in comments:
+        t = c[&#x27;text&#x27;]
+        total_likes += c[&#x27;likeCount&#x27;]
+        if is_spam(t):
+            spam_count += 1
+        elif is_bot_like(t):
+            bot_count += 1
+        else:
+            human_count += 1
+            score = sentiment.polarity_scores(t)[&#x27;compound&#x27;]
+            if score &gt;= 0.05:
+                sentiment_sum[&#x27;positive&#x27;] += 1
+            elif score &lt;= -0.05:
+                sentiment_sum[&#x27;negative&#x27;] += 1
+            else:
+                sentiment_sum[&#x27;neutral&#x27;] += 1
+        if &#x27;hochland&#x27; in t.lower():
+            tone = sentiment.polarity_scores(t)[&#x27;compound&#x27;]
+            polarity = &#x27;позитив&#x27; if tone &gt;= 0.05 else &#x27;негатив&#x27; if tone &lt;= -0.05 else &#x27;нейтрал&#x27;
+            brand_mentions.append({&#x27;text&#x27;: t, &#x27;tone&#x27;: polarity})
+
+    total = len(comments)
+    return {
+        &#x27;bot_pct&#x27;: round(bot_count / total * 100, 2) if total else 0,
+        &#x27;spam_pct&#x27;: round(spam_count / total * 100, 2) if total else 0,
+        &#x27;human_pct&#x27;: round(human_count / total * 100, 2) if total else 0,
+        &#x27;sentiment&#x27;: sentiment_sum,
+        &#x27;most_liked&#x27;: most_liked,
+        &#x27;most_replied&#x27;: most_replied,
+        &#x27;repeated&#x27;: repeated,
+        &#x27;brand_mentions&#x27;: brand_mentions,
+        &#x27;er&#x27;: round(total_likes / human_count, 2) if human_count else 0
+    }
+
+
+@dp.message(CommandStart())
+async def start(m: types.Message):
+    await m.answer(&#x27;Привет! Пришли ссылку на YouTube-видео или ВК-пост, чтобы я проанализировал комментарии.&#x27;)
+
+
+@dp.message()
+async def handle_link(m: types.Message):
+    url = m.text.strip()
+
+    if &#x27;youtu&#x27; in url:
+        video_id = extract_youtube_video_id(url)
+        if not video_id:
+            return await m.answer(&#x27;Не удалось распознать YouTube ссылку.&#x27;)
+        await m.answer(&#x27;🔄 Анализирую комментарии YouTube...&#x27;)
+        comments = fetch_youtube_comments(video_id)
+    elif &#x27;vk.com&#x27; in url:
+        await m.answer(&#x27;🔄 Анализирую комментарии ВКонтакте...&#x27;)
+        comments = fetch_vk_comments(url)
+        if not comments:
+            return await m.answer(&#x27;Не удалось получить комментарии ВКонтакте.&#x27;)
+    else:
+        return await m.answer(&#x27;Нужна ссылка на YouTube или ВК.&#x27;)
+
+    if not comments:
+        return await m.answer(&#x27;Комментариев нет или они отключены.&#x27;)
+
+    res = analyze_comments(comments)
+    s = res[&#x27;sentiment&#x27;]
+    report = (
+        f&quot;🙋 Живые: {res[&#x27;human_pct&#x27;]}%  🤖 Боты: {res[&#x27;bot_pct&#x27;]}%  📢 Спам: {res[&#x27;spam_pct&#x27;]}%\n\n&quot;
+        f&quot;🧠 Тональность (живые): +{s[&#x27;positive&#x27;]}  😐{s[&#x27;neutral&#x27;]}  -{s[&#x27;negative&#x27;]}\n&quot;
+        f&quot;📈 ER (лайков/жизн.): {res[&#x27;er&#x27;]}\n\n&quot;
+        f&quot;🔥 ТОП-лайки:\n&quot; + &quot;\n&quot;.join(
+            f&quot;• {c[&#x27;text&#x27;][:60]}… ({c[&#x27;likeCount&#x27;]}❤️)&quot; for c in res[&#x27;most_liked&#x27;]) + &quot;\n\n&quot;
+        f&quot;🧵 ТОП-обсуждения:\n&quot; + &quot;\n&quot;.join(
+            f&quot;• {c[&#x27;text&#x27;][:60]}… ({c[&#x27;replies&#x27;]} ответов)&quot; for c in res[&#x27;most_replied&#x27;]) + &quot;\n\n&quot;
+        f&quot;🔁 Повторы:\n&quot; + &quot;\n&quot;.join(
+            f&quot;• {t[:60]}… ({cnt} раз)&quot; for t, cnt in res[&#x27;repeated&#x27;]) + &quot;\n\n&quot;
+    )
+    if res[&#x27;brand_mentions&#x27;]:
+        report += &#x27;🔎 Упоминания Hochland:\n&#x27;
+        for bm in res[&#x27;brand_mentions&#x27;]:
+            report += f&quot;• ({bm[&#x27;tone&#x27;]}) {bm[&#x27;text&#x27;][:100]}…\n&quot;
+
+    await m.answer(report[:4096])
+
+
+if __name__ == &#x27;__main__&#x27;:
+    asyncio.run(dp.start_polling(bot))
+</code></pre>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <p>Portfolio case study · Polina Pashintseva</p>
+  </footer>
+</body>
+</html>

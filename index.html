@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Project Portfolio | Polina Pashintseva</title>
+  <meta name="description" content="Portfolio of technical projects in physiological computing, user analytics, and assistive technology." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Project Portfolio</a>
+    <nav aria-label="Site navigation">
+      <a href="index.html">Projects</a>
+      <a href="emg.html">EMG Study</a>
+      <a href="comment-analysis.html">Comment Analysis Bot</a>
+      <a href="gait-analysis.html">Gait Analysis</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="home-hero">
+      <p class="eyebrow">Research & Technical Project Evidence</p>
+      <h1>Three projects on measuring, analyzing, and supporting human behavior</h1>
+      <p class="lead">A compact portfolio for my HCI application: physiological measurement, social media behavior analytics, and smartphone-based gait/posture analysis.</p>
+    </section>
+
+    <section class="section project-cards-section">
+      <p class="section-label">Projects</p>
+      <h2>Case studies</h2>
+      <div class="project-card-grid">
+        <article class="project-card">
+          <a href="emg.html" aria-label="Open EMG project">
+            <img src="assets/emg-setup-overview.jpg" alt="Arduino EMG prototype setup" />
+            <div class="project-card-copy">
+              <p class="eyebrow">Physiological Computing · Human Factors</p>
+              <h3>EMG-Based Measurement of Packaging Opening Effort</h3>
+              <p>Arduino-based EMG prototype for turning subjective complaints about packaging effort into measurable evidence.</p>
+              <span>Open case study →</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="project-card">
+          <a href="comment-analysis.html" aria-label="Open comment analysis bot project">
+            <video muted playsinline preload="metadata" src="assets/comment-bot-demo.mp4"></video>
+            <div class="project-card-copy">
+              <p class="eyebrow">User Analytics · Automation · API Integration</p>
+              <h3>Social Media Comment Analysis Bot</h3>
+              <p>Python Telegram bot for collecting YouTube/VK comments and summarizing discussion patterns, sentiment, spam, and engagement.</p>
+              <span>Open case study →</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="project-card featured">
+          <a href="gait-analysis.html" aria-label="Open gait analysis project">
+            <img src="assets/gait-photo-pose.jpg" alt="Pose estimation screenshot with skeleton overlay" />
+            <div class="project-card-copy">
+              <p class="eyebrow">Computer Vision · Assistive Technology</p>
+              <h3>Smartphone-Based Gait & Posture Analysis</h3>
+              <p>Ongoing React/MediaPipe MVP for analyzing photos and video frames, calculating joint angles, and generating movement-focused prompts.</p>
+              <span>Open case study →</span>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Portfolio case studies · Polina Pashintseva</p>
+  </footer>
+</body>
+</html>

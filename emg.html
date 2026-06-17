@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EMG Packaging Opening Effort Study | Polina Pashintseva</title>
+  <meta name="description" content="Portfolio case study: Arduino-based EMG measurement prototype for evaluating packaging opening effort." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Project Portfolio</a>
+    <nav aria-label="Page navigation">
+      <a href="emg.html">EMG Study</a>
+      <a href="comment-analysis.html">Comment Analysis Bot</a>
+      <a href="gait-analysis.html">Gait Analysis</a>
+      <a href="#overview">Overview</a>
+      <a href="#prototype">Prototype</a>
+      <a href="#experiment">Experiment</a>
+      <a href="#results">Results</a>
+      <a href="#evidence">Evidence</a>
+      <a href="#code">Code</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Physiological Computing · Human Factors · Product Usability Research</p>
+        <h1>EMG-Based Measurement of Packaging Opening Effort</h1>
+        <p class="lead">An Arduino-based EMG prototype built to turn subjective consumer complaints about difficult-to-open packaging into measurable evidence and actionable design decisions.</p>
+        <div class="quick-actions" aria-label="Project links">
+          <a class="button primary" href="https://yourlittlepoline.github.io/-/" target="_blank" rel="noreferrer">Open clickable table</a>
+          <a class="button" href="https://yourlittlepoline.github.io/kutterervsartpack/" target="_blank" rel="noreferrer">Open comparison</a>
+          <a class="button" href="assets/emg-final-report.pdf" target="_blank">View report</a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="assets/emg-setup-overview.jpg" alt="Arduino EMG prototype connected to a laptop during the packaging experiment" />
+        <figcaption>Hardware prototype setup during EMG measurement testing.</figcaption>
+      </figure>
+    </section>
+
+    <section id="overview" class="section two-column">
+      <div>
+        <p class="section-label">01 · Overview</p>
+        <h2>Project summary</h2>
+      </div>
+      <div class="content-card">
+        <p>This project was developed in response to recurring consumer complaints that one cheese packaging format was difficult to open. The key challenge was to move beyond subjective feedback and create an objective method for evaluating opening effort.</p>
+        <p>I led the packaging research project and built an Arduino-based EMG measurement prototype to measure muscle activation during the opening process. The system helped compare packaging component combinations and evaluate whether consumer complaints reflected measurable differences in physical effort.</p>
+        <dl class="facts">
+          <div><dt>Role</dt><dd>Project lead; hardware prototype; Arduino programming; statistical analysis; stakeholder presentation; supplier communication</dd></div>
+          <div><dt>Question</dt><dd>Can muscle activation be used as an objective indicator of perceived opening effort?</dd></div>
+          <div><dt>Output</dt><dd>Prototype, experimental procedure, EMG dataset, interactive visualizations, final report</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="prototype" class="section">
+      <p class="section-label">02 · Prototype</p>
+      <h2>Arduino-based EMG measurement system</h2>
+      <div class="grid cards">
+        <article class="content-card">
+          <h3>Hardware</h3>
+          <p>The prototype used an Arduino board, EMG sensor, button control, buzzer, and electrodes attached to the participant’s forearm.</p>
+        </article>
+        <article class="content-card">
+          <h3>Measurement logic</h3>
+          <p>Each participant completed three trials. Sound signals marked the relaxation and action phases, while subjective answers were collected separately through a Google Form.</p>
+        </article>
+        <article class="content-card">
+          <h3>Visualization</h3>
+          <p>Plotly was used to build interactive statistical visualizations, including a full clickable table and a comparative packaging analysis.</p>
+        </article>
+      </div>
+      <div class="media-grid">
+        <figure>
+          <img src="assets/emg-setup-overview.jpg" alt="Laptop, Arduino board, EMG sensor, electrodes and breadboard on a table" />
+          <figcaption>Prototype overview: Arduino, EMG sensor, electrodes, buzzer, and data input workflow.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/emg-electrode-setup.jpg" alt="Forearm with EMG electrodes attached, with Arduino setup and cheese packages on a table" />
+          <figcaption>Participant setup with forearm electrodes during packaging opening trials.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="experiment" class="section two-column">
+      <div>
+        <p class="section-label">03 · Experiment</p>
+        <h2>From subjective complaint to measurable signal</h2>
+      </div>
+      <div class="content-card">
+        <ol class="steps">
+          <li><strong>Baseline phase:</strong> participant relaxed the arm before opening.</li>
+          <li><strong>Action phase:</strong> participant opened the package after the sound signal.</li>
+          <li><strong>Repeated trials:</strong> three measurements were collected per participant/product condition.</li>
+          <li><strong>Subjective evaluation:</strong> feedback was collected through Google Forms and paired with EMG output.</li>
+        </ol>
+        <p>The script calculated mean and peak EMG values for both baseline and action phases, then printed a summary for all three trials.</p>
+      </div>
+    </section>
+
+    <section id="results" class="section">
+      <p class="section-label">04 · Results</p>
+      <h2>Key findings</h2>
+      <div class="result-grid">
+        <article class="stat-card"><span>~56%</span><p>of tested lids required noticeable or excessive effort.</p></article>
+        <article class="stat-card"><span>12.9%</span><p>of tested lids fell into the red zone, representing the highest usability risk.</p></article>
+        <article class="stat-card"><span>20–40%</span><p>reduction in EMG peaks when using the temporary opening tool.</p></article>
+      </div>
+      <div class="content-card wide">
+        <p>The final report classified packaging combinations into effort zones based on ΔMean and ΔPeak EMG values. The analysis showed that the issue was measurable, not only subjective. One packaging combination — Kutterer container × Artpack lid — produced a much higher share of red-zone results and was identified as the main source of the problem.</p>
+        <p>The temporary opening tool made opening more predictable and comfortable, but did not fully solve the most difficult packaging cases. The findings were presented internally and discussed with the supplier, who later reproduced the conclusions using an independent robotic testing setup.</p>
+      </div>
+    </section>
+
+    <section id="evidence" class="section">
+      <p class="section-label">05 · Evidence</p>
+      <h2>Project artifacts</h2>
+      <div class="evidence-layout">
+        <div class="content-card">
+          <h3>Video demonstration</h3>
+          <video controls preload="metadata" src="assets/emg-demo.mp4"></video>
+        </div>
+        <div class="content-card links-card">
+          <h3>Links and files</h3>
+          <a href="https://yourlittlepoline.github.io/-/" target="_blank" rel="noreferrer">Interactive clickable table</a>
+          <a href="https://yourlittlepoline.github.io/kutterervsartpack/" target="_blank" rel="noreferrer">Comparative packaging analysis</a>
+          <a href="assets/emg-final-report.pdf" target="_blank">Final summary report PDF</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="code" class="section">
+      <p class="section-label">06 · Code</p>
+      <h2>Measurement script excerpt</h2>
+      <details class="code-block">
+        <summary>Show Arduino measurement code</summary>
+<pre><code>const int emgPin = A0;
+const int buttonPin = 2;
+const int buzzerPin = 4;
+
+const unsigned long relaxTime  = 3000;
+const unsigned long actionTime = 5000;
+const int sampleDelay = 5;
+
+const float vRef = 5.0;
+const int adcMax = 1023;
+const float maxVoltage = 3.0 * 1000;
+
+int participant = -1;
+String product = "";
+int state = 0;
+bool dataEntered = false;
+
+int trial = 0;
+const int totalTrials = 3;
+
+float baselineMeans[totalTrials];
+float baselinePeaks[totalTrials];
+float actionMeans[totalTrials];
+float actionPeaks[totalTrials];
+
+const int filterSize = 10;
+
+void setup() {
+  Serial.begin(9600);
+  pinMode(buttonPin, INPUT_PULLUP);
+  pinMode(buzzerPin, OUTPUT);
+}
+
+void performMeasurement(int trialNumber) {
+  tone(buzzerPin, 1000, 500);
+  delay(600);
+  float baselineMean, baselinePeak;
+  measurePhase(relaxTime, baselineMean, baselinePeak);
+
+  tone(buzzerPin, 1500, 500);
+  delay(600);
+  float actionMean, actionPeak;
+  measurePhase(actionTime, actionMean, actionPeak);
+
+  baselineMeans[trialNumber] = baselineMean;
+  baselinePeaks[trialNumber] = baselinePeak;
+  actionMeans[trialNumber] = actionMean;
+  actionPeaks[trialNumber] = actionPeak;
+}</code></pre>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <p>Portfolio case study · Polina Pashintseva</p>
+  </footer>
+</body>
+</html>

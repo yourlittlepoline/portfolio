@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Smartphone-Based Gait Analysis System | Polina Pashintseva</title>
+  <meta name="description" content="Portfolio case study: React and MediaPipe MVP for smartphone-based gait and posture analysis." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Project Portfolio</a>
+    <nav aria-label="Site navigation">
+      <a href="index.html">Projects</a>
+      <a href="emg.html">EMG Study</a>
+      <a href="comment-analysis.html">Comment Analysis Bot</a>
+      <a href="gait-analysis.html">Gait Analysis</a>
+      <a href="#overview">Overview</a>
+      <a href="#features">Features</a>
+      <a href="#evidence">Evidence</a>
+      <a href="#code">Code</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Computer Vision · Assistive Technology · Rehabilitation</p>
+        <h1>Smartphone-Based Gait & Posture Analysis</h1>
+        <p class="lead">An ongoing MVP that uses MediaPipe pose estimation to analyze photos and selected video frames, calculate joint angles, and generate prompts about gait and posture patterns.</p>
+        <div class="quick-actions" aria-label="Project links">
+          <a class="button primary" href="https://gait-analysis-p6zcvpllu-yourlittlepolines-projects.vercel.app/" target="_blank" rel="noreferrer">Open live demo</a>
+          <a class="button" href="assets/gait-analysis-app.jsx" target="_blank">Open code file</a>
+          <a class="button" href="index.html">All projects</a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="assets/gait-photo-pose.jpg" alt="Full-body photo with MediaPipe skeleton overlay and angle measurements" />
+        <figcaption>Photo-based posture analysis with skeleton overlay and angle output.</figcaption>
+      </figure>
+    </section>
+
+    <section id="overview" class="section two-column">
+      <div>
+        <p class="section-label">01 · Overview</p>
+        <h2>Project summary</h2>
+      </div>
+      <div class="content-card">
+        <p>This project grew out of my current work in orthotics and prosthetics, where gait observation and posture assessment are part of understanding how a person interacts with an assistive device.</p>
+        <p>The MVP explores whether a smartphone camera can provide useful first-level observations about posture and gait without requiring a gait lab, multiple sensors, or expensive motion-capture equipment.</p>
+        <dl class="facts">
+          <div><dt>Status</dt><dd>Ongoing MVP</dd></div>
+          <div><dt>Question</dt><dd>Can consumer-grade video and photo input support accessible gait and posture observation?</dd></div>
+          <div><dt>Output</dt><dd>Live web app, pose-estimation workflow, joint-angle calculations, annotated screenshots, automated text summary</dd></div>
+          <div><dt>Important limitation</dt><dd>The app does not diagnose. It searches for visual patterns and suggests what to check further.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <p class="section-label">02 · Features</p>
+      <h2>What the MVP currently does</h2>
+      <div class="grid cards">
+        <article class="content-card">
+          <h3>Three analysis modes</h3>
+          <p>The app supports photo-only, video-only, and combined photo + video analysis modes.</p>
+        </article>
+        <article class="content-card">
+          <h3>Pose estimation</h3>
+          <p>It uses MediaPipe Pose Landmarker to detect body landmarks from uploaded images and selected video frames.</p>
+        </article>
+        <article class="content-card">
+          <h3>Joint-angle calculation</h3>
+          <p>The app calculates knee angles, ankle/foot angles, pelvis tilt, shoulder tilt, trunk lean, and asymmetry-related metrics.</p>
+        </article>
+        <article class="content-card">
+          <h3>Video frame selection</h3>
+          <p>It extracts frames from uploaded video so the user can choose moments from different gait phases.</p>
+        </article>
+        <article class="content-card">
+          <h3>Annotated output</h3>
+          <p>The app renders skeleton connections, landmark points, and angle labels directly over the uploaded image.</p>
+        </article>
+        <article class="content-card">
+          <h3>Interpretive prompts</h3>
+          <p>It generates a compact summary: deviations, checks, questions, cues, and limitations of the frame.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="workflow" class="section two-column">
+      <div>
+        <p class="section-label">03 · Workflow</p>
+        <h2>From camera input to movement-focused summary</h2>
+      </div>
+      <div class="content-card">
+        <ol class="steps">
+          <li><strong>Choose mode:</strong> photo, video, or combined analysis.</li>
+          <li><strong>Upload input:</strong> side video and/or full-body photos from front, back, and side views.</li>
+          <li><strong>Select frames:</strong> choose relevant moments from the walking video.</li>
+          <li><strong>Run pose estimation:</strong> detect landmarks and draw the skeleton overlay.</li>
+          <li><strong>Calculate features:</strong> estimate joint angles, asymmetry, trunk lean, and posture-related values.</li>
+          <li><strong>Generate summary:</strong> show what differs from the expected pattern and what should be checked further.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="evidence" class="section">
+      <p class="section-label">04 · Evidence</p>
+      <h2>Screenshots and live prototype</h2>
+      <div class="media-grid three-media">
+        <figure>
+          <img src="assets/gait-photo-pose.jpg" alt="Photo analysis with skeleton overlay" />
+          <figcaption>Static posture analysis from a full-body photo.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/gait-video-frame.jpg" alt="Video frame analysis with skeleton overlay and angle values" />
+          <figcaption>Selected video frame with joint-angle labels.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/gait-results.jpg" alt="Result page with generated gait and posture summary" />
+          <figcaption>Generated summary: deviations, checks, and questions.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/gait-phase.jpg" alt="Gait phase analysis screenshot" />
+          <figcaption>Gait phase analysis with heel-to-toe and knee-angle interpretation.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/gait-mobile-cards.jpg" alt="Mobile-like interface showing selected gait frames and analysis cards" />
+          <figcaption>Frame cards and per-frame analysis output.</figcaption>
+        </figure>
+      </div>
+      <div class="content-card wide links-card">
+        <h3>Artifacts</h3>
+        <a href="https://gait-analysis-p6zcvpllu-yourlittlepolines-projects.vercel.app/" target="_blank" rel="noreferrer">Live Vercel prototype</a>
+        <a href="assets/gait-analysis-app.jsx" target="_blank">React source code</a>
+      </div>
+    </section>
+
+    <section id="technical" class="section two-column">
+      <div>
+        <p class="section-label">05 · Technical notes</p>
+        <h2>Stack and limitations</h2>
+      </div>
+      <div class="content-card">
+        <h3>Technical stack</h3>
+        <p>React, JavaScript, MediaPipe Tasks Vision, Pose Landmarker, Canvas rendering, browser video frame extraction, Vercel deployment.</p>
+        <h3>Current limitations</h3>
+        <p>The system works from 2D images, so camera angle, clothing, lighting, frame choice, and landmark visibility strongly affect output. It is a prototype for observation and prompting, not a diagnostic tool.</p>
+        <h3>Next directions</h3>
+        <p>Improve gait phase detection, compare multiple time points, add clearer orthosis-focused prompts, and develop a longitudinal view for tracking adaptation over time.</p>
+      </div>
+    </section>
+
+    <section id="code" class="section">
+      <p class="section-label">06 · Code</p>
+      <h2>Source code excerpt</h2>
+      <details class="code-block">
+        <summary>Show React / MediaPipe code excerpt</summary>
+<pre><code>import React, { useEffect, useMemo, useRef, useState } from "react";
+import { FilesetResolver, PoseLandmarker } from "@mediapipe/tasks-vision";
+
+const MODEL_URL =
+  "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_full/float16/latest/pose_landmarker_full.task";
+
+const ANALYSIS_MODES = {
+  VIDEO: "video",
+  PHOTO: "photo",
+  BOTH: "both",
+};
+
+const LANDMARKS = {
+  nose: 0,
+  leftShoulder: 11,
+  rightShoulder: 12,
+  leftHip: 23,
+  rightHip: 24,
+  leftKnee: 25,
+  rightKnee: 26,
+  leftAnkle: 27,
+  rightAnkle: 28,
+  leftHeel: 29,
+  rightHeel: 30,
+  leftFootIndex: 31,
+  rightFootIndex: 32,
+};
+
+function computeMetrics(landmarks, view) {
+  const l = getPointGetter(landmarks);
+  const leftKneeAngle = angleAt(l("leftHip"), l("leftKnee"), l("leftAnkle"));
+  const rightKneeAngle = angleAt(l("rightHip"), l("rightKnee"), l("rightAnkle"));
+  const leftFootPitch = lineAngle(l("leftHeel"), l("leftFootIndex"));
+  const rightFootPitch = lineAngle(l("rightHeel"), l("rightFootIndex"));
+
+  return {
+    leftKneeAngle,
+    rightKneeAngle,
+    leftFootPitch,
+    rightFootPitch,
+  };
+}</code></pre>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <p>Portfolio case study · Polina Pashintseva</p>
+  </footer>
+</body>
+</html>
